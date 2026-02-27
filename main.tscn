@@ -1,7 +1,8 @@
-[gd_scene load_steps=8 format=3 uid="uid://b3sv8qp0k4xaj"]
+[gd_scene load_steps=9 format=3 uid="uid://b3sv8qp0k4xaj"]
 
 [ext_resource type="Script" uid="uid://ggrduoy3sbdr" path="res://main.gd" id="1_0xm2m"]
 [ext_resource type="PackedScene" uid="uid://y42qq4ryo42v" path="res://xr_origin.tscn" id="2_h2yge"]
+[ext_resource type="Texture2D" uid="uid://brl7u0jcitg22" path="res://icon.svg" id="3_h2yge"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_0xm2m"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -41,3 +42,8 @@ shape = SubResource("BoxShape3D_7dm0k")
 mesh = SubResource("BoxMesh_ig7tw")
 
 [node name="XROrigin3D" parent="." instance=ExtResource("2_h2yge")]
+
+[node name="Sprite3D" type="Sprite3D" parent="."]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, -0.027789593, 0.87222767, -1.1609855)
+visible = false
+texture = ExtResource("3_h2yge")
