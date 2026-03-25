@@ -1,8 +1,11 @@
-[gd_scene load_steps=9 format=3 uid="uid://b3sv8qp0k4xaj"]
+[gd_scene load_steps=12 format=3 uid="uid://b3sv8qp0k4xaj"]
 
 [ext_resource type="Script" uid="uid://ggrduoy3sbdr" path="res://main.gd" id="1_0xm2m"]
 [ext_resource type="PackedScene" uid="uid://y42qq4ryo42v" path="res://xr_origin.tscn" id="2_h2yge"]
 [ext_resource type="Texture2D" uid="uid://brl7u0jcitg22" path="res://icon.svg" id="3_h2yge"]
+[ext_resource type="Script" uid="uid://b3b678apadg" path="res://scripts/xr_init_manager.gd" id="4_xr_init"]
+[ext_resource type="Script" uid="uid://b2psvniskbev7" path="res://scripts/video_stream_manager.gd" id="5_video_stream"]
+[ext_resource type="Script" uid="uid://x4g1guq6y4bn" path="res://scripts/controller_tracker.gd" id="6_controller_tracker"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_0xm2m"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -24,6 +27,16 @@ size = Vector3(5, 0.1, 5)
 
 [node name="Main" type="Node3D"]
 script = ExtResource("1_0xm2m")
+id = 8772
+
+[node name="XRInitManager" type="Node" parent="."]
+script = ExtResource("4_xr_init")
+
+[node name="VideoStreamManager" type="Node3D" parent="."]
+script = ExtResource("5_video_stream")
+
+[node name="ControllerTracker" type="Node3D" parent="."]
+script = ExtResource("6_controller_tracker")
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="."]
 environment = SubResource("Environment_1bvp3")
